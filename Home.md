@@ -1,4 +1,4 @@
-**MyvaData** is Starter kit or sample project for creating specific custom forms and data viewing. It consists:
+**MyvaData** is Starter kit or sample project for creating specific custom forms and data viewing. All logic based on client side. It consists:
 
 ***
 
